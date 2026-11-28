@@ -1,0 +1,20 @@
+{"id": 1, "question": "Pod jaki numer WhatsApp dzwonić w sprawie rezerwacji?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["662", "398", "126"]}
+{"id": 2, "question": "Jaki adres ma camping AgroCamping Olsztyn?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["Młodzieżowa", "11-041"]}
+{"id": 3, "question": "Nad jakim jeziorem leży camping?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["Ukiel", "pomosty"]}
+{"id": 4, "question": "Ile kosztuje za noc osoba dorosła w stawce bazowej?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["dorosła", "25 zł", "13 lat"]}
+{"id": 5, "question": "Jaka jest dopłata w sezonie wysokim i kiedy on trwa?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["dopłata", "23", "1.07", "30.09"]}
+{"id": 6, "question": "Jakie formy płatności przyjmuje camping?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["BLIK", "przelew", "gotówka"]}
+{"id": 7, "question": "Czy camping pobiera zaliczkę przy rezerwacji?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["Zaliczki", "pobieramy"]}
+{"id": 8, "question": "Ile kosztuje nocleg kampera za noc?", "expected_source": "agrocamping-faq.md", "expected_keywords": ["Kamper", "50 zł"]}
+{"id": 9, "question": "Na jakim modelu i w jakim trybie pracuje lead orkiestrator?", "expected_source": "operating-model.md", "expected_keywords": ["Opus 5", "plan mode", "max"]}
+{"id": 10, "question": "Jaki reasoning ma lead OMX, gdy pracuje z workerami?", "expected_source": "operating-model.md", "expected_keywords": ["ultra", "workerów"]}
+{"id": 11, "question": "Kto planuje flotę większą niż 4 agentów?", "expected_source": "operating-model.md", "expected_keywords": ["Fable 5 max", "4 agentów"]}
+{"id": 12, "question": "Na który kanał ntfy nie wolno wysyłać informacji o kodzie i audytach?", "expected_source": "operating-model.md", "expected_keywords": ["Recepcja", "audytach"]}
+{"id": 13, "question": "Jakie trailery w commitach są zakazane?", "expected_source": "operating-model.md", "expected_keywords": ["Co-Authored-By", "trailery"]}
+{"id": 14, "question": "Jaki wzór ma commit message według standardu językowego?", "expected_source": "language-standard.md", "expected_keywords": ["type(scope)", "imperative"]}
+{"id": 15, "question": "Który standard językowy uchylono decyzją ownera z 2026-11-12?", "expected_source": "language-standard.md", "expected_keywords": ["Fleet English", "uchyla"]}
+{"id": 16, "question": "Jaki język mają mieć tytuł i opis merge requesta?", "expected_source": "language-standard.md", "expected_keywords": ["DO USTALENIA", "merge requesta"]}
+{"id": 17, "question": "Na jakich technologiach stoi backend panelu recepcji?", "expected_source": "agrocamping-stack-narzedziowy.md", "expected_keywords": ["Express", "Prisma", "SQLite"]}
+{"id": 18, "question": "Czego wymaga wynik modelu Ollama?", "expected_source": "agrocamping-stack-narzedziowy.md", "expected_keywords": ["Ollama", "kontroli człowieka"]}
+{"id": 19, "question": "Jaki jest kanoniczny katalog workspace AgroCamping?", "expected_source": "agrocamping-stack-narzedziowy.md", "expected_keywords": ["projects-agrocamping", "workspace"]}
+{"id": 20, "question": "Na czym stoi publiczna strona agrocamping.eu i gdzie jest hostowana?", "expected_source": "agrocamping-stack-narzedziowy.md", "expected_keywords": ["Next.js", "Viperhost", "DirectAdmin"]}
